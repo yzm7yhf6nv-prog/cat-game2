@@ -1,0 +1,9 @@
+{
+  "name": "Мой Кот",
+  "short_name": "Мой Кот",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#121216",
+  "theme_color": "#121216",
+  "icons": []
+}
