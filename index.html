@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Мой Кот</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="header">
+            <h1 id="cat-name">Барсик</h1>
+            <span id="status-text" class="status-badge">В норме</span>
+        </header>
+
+        <main class="cat-stage">
+            <div id="floating-effect" class="floating-effect"></div>
+            <div id="cat-sprite" class="cat-sprite">😺</div>
+        </main>
+
+        <section class="stats-panel">
+            <div class="stat-row">
+                <span class="stat-label">🍗 Сытость</span>
+                <div class="progress-bar">
+                    <div id="hunger-bar" class="progress-fill hunger"></div>
+                </div>
+                <span id="hunger-val" class="stat-val">100%</span>
+            </div>
+
+            <div class="stat-row">
+                <span class="stat-label">💖 Счастье</span>
+                <div class="progress-bar">
+                    <div id="happiness-bar" class="progress-fill happiness"></div>
+                </div>
+                <span id="happiness-val" class="stat-val">100%</span>
+            </div>
+
+            <div class="stat-row">
+                <span class="stat-label">⚡ Энергия</span>
+                <div class="progress-bar">
+                    <div id="energy-bar" class="progress-fill energy"></div>
+                </div>
+                <span id="energy-val" class="stat-val">100%</span>
+            </div>
+        </section>
+
+        <footer class="controls">
+            <button id="btn-feed" class="btn">🐟 Кормить</button>
+            <button id="btn-play" class="btn">🧶 Играть</button>
+            <button id="btn-sleep" class="btn">💤 Спать</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
